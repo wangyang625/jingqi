@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">暖期 MoonCare</string>
+    <string name="title_activity_main">暖期 MoonCare</string>
+    <string name="package_name">com.mooncare.tracker</string>
+    <string name="custom_url_scheme">com.mooncare.tracker</string>
+</resources>
